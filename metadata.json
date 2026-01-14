@@ -1,0 +1,7 @@
+{
+  "name": "Hafiz AI - Smart Quran Assistant",
+  "description": "An AI-powered application to help users memorize and revise the Quran by analyzing their recitation using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

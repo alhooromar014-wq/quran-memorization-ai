@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hafiz AI - مساعد حفظ القرآن</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Noto Sans Arabic', sans-serif;
+        background-color: #FAF9F6;
+      }
+      .quran-text {
+        font-family: 'Amiri', serif;
+      }
+      
+      /* Ornate Mushaf Page Style */
+      .mushaf-page-container {
+        background: radial-gradient(circle, #ffffff 0%, #fdfbf7 100%);
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        position: relative;
+      }
+
+      /* Multi-layered Ornate Frame */
+      .mushaf-frame {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        border: 2px solid #C9A44C;
+        margin: 10px;
+        z-index: 5;
+      }
+
+      .mushaf-frame-outer {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        border: 15px solid transparent;
+        border-image: linear-gradient(45deg, #0F3D2E, #C9A44C, #0F3D2E) 1;
+        z-index: 4;
+      }
+
+      /* Corner Decorations */
+      .mushaf-corner {
+        position: absolute;
+        width: 60px;
+        height: 60px;
+        z-index: 10;
+        color: #C9A44C;
+      }
+      .corner-tl { top: 0; left: 0; }
+      .corner-tr { top: 0; right: 0; transform: rotate(90deg); }
+      .corner-bl { bottom: 0; left: 0; transform: rotate(-90deg); }
+      .corner-br { bottom: 0; right: 0; transform: rotate(180deg); }
+
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #C9A44C;
+        border-radius: 10px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #0F3D2E;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.469.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
